@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Fertilizer Overuse Detection System</title>
+
+    <style>
+
+        body{
+
+    background-image:url("{{ url_for('static', filename='images/fertilizer.jpg') }}");
+    
+    background-size:cover;
+    background-repeat:no-repeat;
+    background-position:center;
+
+    font-family:Arial;
+    margin:0;
+    padding:0;
+    color:white;
+
+    
+    }
+
+.overlay{
+
+/*background-color:rgba(0,0,0,0.5);*/
+
+height:100vh;
+
+display:flex;
+justify-content:center;
+align-items:center;
+
+}
+/* ===== LINKS AS BUTTON ===== */
+/* Button container */
+.button-group{
+
+    display:flex;
+    justify-content:center;
+    gap:20px; /* space between buttons */
+}
+
+.btn{
+    display: inline-block;
+    padding: 12px 28px;
+    margin: 6px;
+    background-color: #046f31;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    font-size:18px;
+
+    transition:0.3s;
+}
+
+.btn:hover{
+    background-color: #219150;
+}
+
+
+        /*.navbar{
+            background:#2c4a6b;
+            padding:15px;
+        }
+
+        .navbar a{
+            color:white;
+            text-decoration:none;
+            margin-right:20px;
+            font-weight:bold;
+        } */
+
+        .container{
+            text-align:center;
+            padding:40px;
+        }
+
+        .content{
+        max-width:700px;
+        }
+
+        .title{
+            font-size:48px;
+            font-weight:bold;
+            color:white;
+            margin-bottom:15px;
+        }
+
+        .subtitle{
+            font-size:18px;
+            /*color:whitesmoke; */
+            margin-bottom:60px;
+        }
+
+        
+    </style>
+</head>
+
+<body>
+
+<!--<div class="navbar"> 
+
+<a href="/">Home</a>
+<a href="/login">Login</a>
+<a href="/register">Register</a>
+<a href="/admin">Admin</a>
+
+</div> -->
+
+<div class="overlay">
+<div class="container">
+
+<div class="title">
+🌱 Fertilizer Overuse Detection System
+</div>
+
+<div class="subtitle">
+AI based system to detect fertilizer overuse
+
+</div>
+<div class="button-group">
+
+            <a href="/login" class="btn">Login</a>
+
+            <a href="/register" class="btn">Register</a>
+
+            <a href="/admin" class="btn">Admin Login</a>
+
+        </div>
+
+</div>
+</div>
+
+</body>
+</html>

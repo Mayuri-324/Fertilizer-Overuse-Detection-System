@@ -1,0 +1,25 @@
+<div class="navbar">
+
+    <div class="menu">
+
+        {% if session.get("user_id") %}
+            <!--<a href="/dashboard">Dashboard</a>
+            <a href="/download_report">Download Report</a>
+            
+            <a href="/logout">Logout</a>-->
+
+        {% elif session.get("admin") %}
+            <a href="/admin_dashboard">Admin Dashboard</a>
+            <a href="/logout">Logout</a>
+
+        {% else %}
+            <a href="/">Home</a>
+            <a href="/login">Login</a>
+            <a href="/register">Register</a>
+            <a href="/admin">Admin</a> 
+
+        {% endif %}
+
+    </div>
+
+</div>

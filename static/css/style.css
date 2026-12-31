@@ -1,0 +1,93 @@
+body {
+
+background-color:#f4f6f9;
+
+font-family:Segoe UI;
+
+margin:0;
+
+}
+
+/* navbar */
+
+.navbar {
+
+background:#2c3e50;
+
+color:white;
+
+padding:15px;
+
+}
+
+/* card */
+
+.card {
+
+background:white;
+
+padding:30px;
+
+width:420px;
+
+margin:50px auto;
+
+border-radius:10px;
+
+box-shadow:0 0 15px rgba(0,0,0,0.2);
+
+}
+
+/* error */
+
+.error {
+
+background:#ffcccc;
+
+color:red;
+
+padding:10px;
+
+margin-bottom:10px;
+
+border-radius:5px;
+
+}
+
+/* container */
+
+.container {
+
+width:80%;
+
+margin:auto;
+
+margin-top:40px;
+
+}
+
+/* table */
+
+table {
+
+width:100%;
+
+border-collapse:collapse;
+
+}
+
+th {
+
+background:#34495e;
+
+color:white;
+
+}
+
+td,th {
+
+padding:10px;
+
+border:1px solid #ccc;
+
+}

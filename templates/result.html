@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Prediction Result | Fertilizer Overuse Detection</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+
+    <style>
+
+body{
+    font-family: 'Segoe UI', sans-serif;
+    margin:0;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background: #eef2f7;
+}
+
+/* MAIN CARD */
+.result-container{
+    width:550px;
+    padding:40px;
+    border-radius:16px;
+
+    background: rgba(255,255,255,0.95);
+    backdrop-filter: blur(10px);
+
+    box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+
+    text-align:center;
+
+    animation: fadeIn 0.6s ease-in-out;
+}
+
+/* Animation */
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(20px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+h1{
+    margin-bottom:20px;
+    font-size:32px;
+    color:#2c3e50;
+}
+
+/* STATUS */
+.overuse{
+    color:#e74c3c;
+    font-weight:bold;
+    font-size:24px;
+    margin-bottom:25px;
+}
+
+.optimal{
+    color:#27ae60;
+    font-weight:bold;
+    font-size:24px;
+    margin-bottom:25px;
+}
+
+/* WEATHER BOX */
+.weather-box{
+    background:#f4f6f9;
+    padding:20px;
+    border-radius:15px;
+    margin-bottom:20px;
+    text-align:left;
+}
+
+.weather-box h3{
+    text-align:center;
+    margin-bottom:15px;
+}
+
+/* RECOMMENDATION BOX */
+.recommendation-box{
+    background:#e8f8f5;
+    padding:20px;
+    border-radius:15px;
+    margin-bottom:25px;
+    text-align:left;
+}
+
+.recommendation-box h3{
+    text-align:center;
+    margin-bottom:15px;
+}
+
+/* BUTTON SECTION */
+.button-group{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+}
+
+/* BUTTON STYLE */
+.btn{
+    padding:12px 25px;
+    border:none;
+    border-radius:8px;
+    text-decoration:none;
+    font-size:15px;
+    font-weight:600;
+    color:white;
+    transition:0.3s;
+}
+
+/* Download Button */
+.download{
+    background:#27ae60;
+}
+
+.download:hover{
+    background:#1e8449;
+    transform:translateY(-2px);
+}
+
+/* Back Button */
+.back{
+    background:#3498db;
+}
+
+.back:hover{
+    background:#21618c;
+    transform:translateY(-2px);
+}
+
+</style>
+
+</head>
+<body>
+
+<div class="result-container">
+
+    <h1>Prediction Result</h1>
+
+    {% if result == "Overuse" %}
+        <p class="overuse">Fertilizer Status: OVERUSE DETECTED</p>
+    {% else %}
+        <p class="optimal">Fertilizer Status: OPTIMAL</p>
+    {% endif %}
+
+
+    <!-- Weather Data -->
+    <div class="weather-box">
+
+        <h3>Weather Information</h3>
+
+        <p><b>Temperature:</b> {{ temperature }} °C</p>
+
+        <p><b>Rainfall:</b> {{ rainfall }} mm</p>
+
+        <p><b>Humidity:</b> {{ humidity }} %</p>
+
+    </div>
+
+
+    <!-- Recommendation -->
+    <div class="recommendation-box">
+
+        <h3>Recommendation</h3>
+
+        <p>{{ recommendation }}</p>
+
+    </div>
+
+
+    <!-- Buttons -->
+    <div class="button-group">
+
+    <a href="/download_report" class="btn download">
+        Download Report
+    </a>
+
+    <a href="/dashboard" class="btn back">
+        Back to Dashboard
+    </a>
+
+</div>
+
+</div>
+
+</body>
+</html>
